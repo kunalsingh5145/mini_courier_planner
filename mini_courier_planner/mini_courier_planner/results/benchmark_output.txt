@@ -1,0 +1,28 @@
+1) SORTING COMPARISON (time in seconds, best of 3)
+     n       merge   insertion      bubble
+   100     0.00031     0.00072     0.00135
+   500     0.00322     0.01888     0.03419
+  1000     0.00462     0.07421     0.14460
+  2000     0.00989     0.28497     0.61167
+  4000     0.01938     1.20162     2.73947
+
+2) KNAPSACK DP (capacity = 100 kg, varying parcels)
+  n=  50  time=0.00192s
+  n= 100  time=0.00598s
+  n= 200  time=0.00807s
+  n= 400  time=0.01614s
+  n= 800  time=0.03119s
+
+3) DIJKSTRA (single source) and NEAREST-NEIGHBOR TSP
+ nodes    dijkstra    NN-TSP(40 stops)
+   100     0.00017            0.000279
+   500     0.00113            0.000181
+  1000     0.00269            0.000182
+  2000     0.00670            0.000249
+  4000     0.01889            0.000198
+
+4) END-TO-END PIPELINE: runtime of each major step
+case     parcels  nodes   cap    sorting   knapsack   dijkstra        tsp     total
+Small         12     10    30    0.00004    0.00016    0.00012    0.00002   0.00034
+Medium       500    300   150    0.00272    0.03138    0.05214    0.00080   0.08705
+Large       3000   2000   300    0.01507    0.41787    1.62501    0.01251   2.07046
